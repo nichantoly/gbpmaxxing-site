@@ -24,5 +24,5 @@ Sharing: free to share unmodified with the author's name on it. Not for resale.
 ## Optional
 
 - [Mike Giampa on LinkedIn](https://www.linkedin.com/in/mike-giampa-appraiser/): The author.
-- [DC Metro Appraisals](https://dcmetroappraisals.com/): The author's appraisal company, the business the playbook was built on.
+- [DC Metro Appraisals](https://www.dcmetroappraisals.com/): The author's appraisal company, the business the playbook was built on.
 - [Email](mailto:free@gbpmaxxing.com): Questions about the guide.
